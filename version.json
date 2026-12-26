@@ -1,5 +1,11 @@
 {
-  "duofit": { "build": 71 },
-  "duokitchen": { "build": 15 },
-  "mykitchen": { "build": 15 }
+  "duofit": {
+    "build": 73
+  },
+  "duokitchen": {
+    "build": 16
+  },
+  "mykitchen": {
+    "build": 16
+  }
 }
